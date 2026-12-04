@@ -5,19 +5,19 @@ class BsshKeygen < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lablup/bssh/releases/download/v3.1.3/bssh-keygen-macos-aarch64.zip"
-      sha256 "22bfa0be24f413c84012170e7de7712e835adc3d6f4cb9df01a775b40e05083b"
+      url "https://github.com/lablup/bssh/releases/download/v3.2.0/bssh-keygen-macos-aarch64.zip"
+      sha256 "a90196a6679d0acdb4d15589399ba3f255ebe5fe197bfbae678491982c32da72"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lablup/bssh/releases/download/v3.1.3/bssh-keygen-linux-aarch64.tar.gz"
-      sha256 "c847abf1daed1d5861f47c2540cc8da318ece4995071f088fc7a89233635aa15"
+      url "https://github.com/lablup/bssh/releases/download/v3.2.0/bssh-keygen-linux-aarch64.tar.gz"
+      sha256 "f0b4d40209becb004c34f4b531ddcb7dd417cd5baca888037ad6b6347685cf9b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lablup/bssh/releases/download/v3.1.3/bssh-keygen-linux-x86_64.tar.gz"
-      sha256 "f96dc5c86b502a37b51ac603d4d7b2a11e983c34da4731c1705ca4f8613a0fa7"
+      url "https://github.com/lablup/bssh/releases/download/v3.2.0/bssh-keygen-linux-x86_64.tar.gz"
+      sha256 "a7377ab58e3b7758a77e1a28ce469f1d932b3c3d7394d2f2d8ab1ab9583d8fb6"
     end
   end
 
