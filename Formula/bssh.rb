@@ -5,19 +5,19 @@ class Bssh < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lablup/bssh/releases/download/v3.3.0/bssh-macos-aarch64.zip"
-      sha256 "4cea95a584e88a3640f58915e4fce626762684f30f35173c275a361184fa200e"
+      url "https://github.com/lablup/bssh/releases/download/v3.3.1/bssh-macos-aarch64.zip"
+      sha256 "ac9aa5be1b142a9cdceefa4d9f7629189ef86efd48f8dfa7845a8e4ad4cf432d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lablup/bssh/releases/download/v3.3.0/bssh-linux-aarch64.tar.gz"
-      sha256 "dc635a1c361da8a9a33b8c8f5b7df45d00e4d86d46d01d7e65445b8c66c89848"
+      url "https://github.com/lablup/bssh/releases/download/v3.3.1/bssh-linux-aarch64.tar.gz"
+      sha256 "6d94eaf88caaa9b765bd0c4c58b793ab6db8b833461a82768e6a1fdda967f522"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lablup/bssh/releases/download/v3.3.0/bssh-linux-x86_64.tar.gz"
-      sha256 "8fb06c73c82feccfd7afd522759f4146975fac78ba663b78fb1a67c37ebd7cf2"
+      url "https://github.com/lablup/bssh/releases/download/v3.3.1/bssh-linux-x86_64.tar.gz"
+      sha256 "6651a4e0cb95e745f09cff15f55a8ec522d0513a5b165c344d3dc2c95d406ce5"
     end
   end
 
