@@ -5,19 +5,19 @@ class AllSmi < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lablup/all-smi/releases/download/v0.31.0/all-smi-macos-aarch64.zip"
-      sha256 "b508d866c73ce9c428a943f66895218692d835235063fd2a7f9a49fabfb128b2"
+      url "https://github.com/lablup/all-smi/releases/download/v0.31.1/all-smi-macos-aarch64.zip"
+      sha256 "345f455104bda2319a731110c77af1d62c5cbfd6af7431b600fbc98f4a5cd63a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lablup/all-smi/releases/download/v0.31.0/all-smi-linux-aarch64.tar.gz"
-      sha256 "bd0009a66a2576dccaff0de34e6cf0a8d7625da69c4822365ec2ac5f0329f823"
+      url "https://github.com/lablup/all-smi/releases/download/v0.31.1/all-smi-linux-aarch64.tar.gz"
+      sha256 "6e204d6f0d7959c00ebd1e48360808f2511491998db1542f552a950d6f4c20f3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lablup/all-smi/releases/download/v0.31.0/all-smi-linux-x86_64.tar.gz"
-      sha256 "4315899bbededc73d0b93fe1467d852951c30a0f145c23313157e3fedfac940e"
+      url "https://github.com/lablup/all-smi/releases/download/v0.31.1/all-smi-linux-x86_64.tar.gz"
+      sha256 "d4b3c809b0cb9eedc6282742faea46ac785933ef9918e6ee5074f60bf7925a77"
     end
   end
 
